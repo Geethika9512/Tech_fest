@@ -1,0 +1,30 @@
+# Local database credentials
+/connection.php
+
+# Environment secrets
+.env
+.env.*
+
+# Database backups and private data
+*.sql
+!/database/database.sql
+*.sql.gz
+
+# Dependencies
+/vendor/
+
+# Backup files
+*_backup.php
+*_before_demo.php
+payment_before_demo.php
+old_payment_backup/
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
